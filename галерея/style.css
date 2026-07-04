@@ -1,0 +1,23 @@
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+.gallery img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(12, 1, 1);
+    transition:transforrm 0.3s ;
+}
+.gallery img:hover{
+    transform: scale(1.05);
+}
+body{
+    font-family: sans-serif;
+    background-color: rgb(1, 1, 29);
+    color: bisque;
+}
